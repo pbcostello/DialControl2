@@ -17,6 +17,7 @@
 @interface DialUIView : UIView
 
 @property (nonatomic) IBOutlet UIImageView *background;
+@property (nonatomic) IBOutlet UILabel *label;
 @property (nonatomic,weak) IBOutlet id<DialUIView_delegate> dialUIView_delegate;
 -(CGFloat) rotation;
 

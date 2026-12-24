@@ -9,16 +9,14 @@
 #import "DialUIView.h"
 #define M_PIx2 (M_PI*2)
 
-@interface DialUIView ()
-{
+@interface DialUIView () {
     CGFloat rotation;
 }
 @end
 
 @implementation DialUIView
 
--(double) getRadian:(CGPoint) v
-{
+-(double) getRadian:(CGPoint) v {
     double l = sqrt((v.x*v.x)+(v.y*v.y));
     if (l == 0)
         return 0;
@@ -31,8 +29,7 @@
     return radian;
 }
 
--(double) getMoveAngle: (CGPoint )v1 :(CGPoint) v2
-{
+-(double) getMoveAngle: (CGPoint )v1 :(CGPoint) v2 {
     CGFloat midPtX = self.frame.size.width/2;
     CGFloat midPtY = self.frame.size.height/2;
     
@@ -45,8 +42,7 @@
     return diff<=M_PI ? diff : -((radian2-radian1) + M_PIx2);
 }
 
--(void) touchesMoved:(NSSet *)touches withEvent:(UIEvent *)event
-{
+-(void) touchesMoved:(NSSet *)touches withEvent:(UIEvent *)event {
     UITouch *touch1 = [[touches allObjects] objectAtIndex:0];
     rotation -= [self getMoveAngle:[touch1 locationInView:self] :[touch1 previousLocationInView:self]];
     self.background.transform = CGAffineTransformMakeRotation(rotation);
@@ -62,8 +58,7 @@
     return self;
 };
 
--(CGFloat) rotation
-{
+-(CGFloat) rotation {
     return rotation;
 }
 

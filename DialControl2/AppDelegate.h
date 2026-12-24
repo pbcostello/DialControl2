@@ -2,15 +2,12 @@
 //  AppDelegate.h
 //  DialControl2
 //
-//  Created by Patrick Costello.
-//  Copyright (c) 2015 Patrick Costello. All rights reserved.
+//  Created by Patrick Costello on 12/24/26.
 //
 
 #import <UIKit/UIKit.h>
 
 @interface AppDelegate : UIResponder <UIApplicationDelegate>
-
-@property (strong, nonatomic) UIWindow *window;
 
 
 @end

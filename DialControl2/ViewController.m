@@ -9,27 +9,20 @@
 #import "ViewController.h"
 #import "DialUIView.h"
 
-@interface ViewController ()<DialUIView_delegate>
-@property (nonatomic) IBOutlet UILabel *label1;
-@property (nonatomic) IBOutlet UILabel *label2;
+@interface ViewController ()
 @end
 
 @implementation ViewController
 
--(void) dialUIViewMoved:(DialUIView*)dialUIView
-{
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    // Do any additional setup after loading the view.
+}
+
+-(void) dialUIViewMoved:(DialUIView*)dialUIView {
     //show rotation in degrees
-    NSString *rotation = [NSString stringWithFormat:@"%.2f",(dialUIView.rotation*(180/M_PI))];
-    
-    switch (dialUIView.tag)
-    {
-        case 0:
-            _label1.text = rotation;
-            break;
-        case 1:
-            _label2.text = rotation;
-            break;
-    }
+    dialUIView.label.text = [NSString stringWithFormat:@"%.2f",(dialUIView.rotation*(180/M_PI))];
+
 }
 
 @end

@@ -1,100 +1,156 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="11201" systemVersion="15G1004" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25509" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Y6W-OH-hqX">
+    <device id="retina6_3" orientation="portrait" appearance="light"/>
     <dependencies>
-        <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="11161"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25507"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--DialUI View delegate-->
-        <scene sceneID="tne-QT-ifu">
+        <!--View Controller-->
+        <scene sceneID="s0d-6b-0kx">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" sceneMemberID="viewController">
-                    <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
-                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
-                    </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="768" height="1024"/>
+                <viewController id="Y6W-OH-hqX" customClass="ViewController" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wVN-xH-YP2" userLabel="DialUI View 1" customClass="DialUIView">
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ANj-Xo-SpI">
+                                <rect key="frame" x="16" y="107" width="370" height="240"/>
                                 <subviews>
-                                    <imageView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" fixedFrame="YES" image="pie01.png" translatesAutoresizingMaskIntoConstraints="NO" id="cZv-Is-OUW">
-                                        <frame key="frameInset" width="200" height="200"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                    </imageView>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="23H-PH-bzG">
+                                        <rect key="frame" x="8" y="16" width="168" height="204"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZHe-4M-IsW" customClass="DialUIView">
+                                                <rect key="frame" x="20" y="20" width="128" height="128"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="pie01" translatesAutoresizingMaskIntoConstraints="NO" id="xBQ-37-sOW">
+                                                        <rect key="frame" x="0.0" y="0.0" width="128" height="128"/>
+                                                    </imageView>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="128" id="W6n-FZ-Aaq"/>
+                                                    <constraint firstAttribute="bottom" secondItem="xBQ-37-sOW" secondAttribute="bottom" id="ZwY-mI-Etl"/>
+                                                    <constraint firstAttribute="height" constant="128" id="aRy-tx-ALS"/>
+                                                    <constraint firstAttribute="trailing" secondItem="xBQ-37-sOW" secondAttribute="trailing" id="fJb-x0-vZD"/>
+                                                    <constraint firstItem="xBQ-37-sOW" firstAttribute="top" secondItem="ZHe-4M-IsW" secondAttribute="top" id="i8q-bo-6Xq"/>
+                                                    <constraint firstItem="xBQ-37-sOW" firstAttribute="leading" secondItem="ZHe-4M-IsW" secondAttribute="leading" id="nZn-o5-Ijm"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outlet property="background" destination="xBQ-37-sOW" id="lpu-f3-aWf"/>
+                                                    <outlet property="dialUIView_delegate" destination="Y6W-OH-hqX" id="rnr-Wf-2UZ"/>
+                                                    <outlet property="label" destination="mZ8-W3-zP0" id="97Y-kY-doW"/>
+                                                </connections>
+                                            </view>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mZ8-W3-zP0">
+                                                <rect key="frame" x="79" y="163" width="10.333333333333329" height="21"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="21" id="tm8-5l-zem"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstItem="ZHe-4M-IsW" firstAttribute="top" secondItem="23H-PH-bzG" secondAttribute="top" constant="20" symbolic="YES" id="Wg9-0J-mjf"/>
+                                            <constraint firstAttribute="width" constant="168" id="gPY-DI-X8e"/>
+                                            <constraint firstItem="ZHe-4M-IsW" firstAttribute="centerX" secondItem="23H-PH-bzG" secondAttribute="centerX" id="j46-cf-XVI"/>
+                                            <constraint firstItem="mZ8-W3-zP0" firstAttribute="centerX" secondItem="23H-PH-bzG" secondAttribute="centerX" id="qe6-s1-4Wh"/>
+                                            <constraint firstItem="mZ8-W3-zP0" firstAttribute="top" secondItem="ZHe-4M-IsW" secondAttribute="bottom" constant="15" id="ybT-XH-fWJ"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jjr-eX-Slo">
+                                        <rect key="frame" x="193" y="18" width="168" height="204"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kXo-1i-Wtc" customClass="DialUIView">
+                                                <rect key="frame" x="20" y="20" width="128" height="128"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="pie02" translatesAutoresizingMaskIntoConstraints="NO" id="RFa-12-tb3">
+                                                        <rect key="frame" x="0.0" y="0.0" width="128" height="128"/>
+                                                    </imageView>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="RFa-12-tb3" firstAttribute="top" secondItem="kXo-1i-Wtc" secondAttribute="top" id="VpK-i6-2kr"/>
+                                                    <constraint firstAttribute="bottom" secondItem="RFa-12-tb3" secondAttribute="bottom" id="e4i-Mg-AOX"/>
+                                                    <constraint firstItem="RFa-12-tb3" firstAttribute="leading" secondItem="kXo-1i-Wtc" secondAttribute="leading" id="htD-fP-6k1"/>
+                                                    <constraint firstAttribute="width" constant="128" id="nvs-GR-bro"/>
+                                                    <constraint firstAttribute="trailing" secondItem="RFa-12-tb3" secondAttribute="trailing" id="xf2-R6-tWC"/>
+                                                    <constraint firstAttribute="height" constant="128" id="z7E-ty-Wo3"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outlet property="background" destination="RFa-12-tb3" id="JkY-M9-DMK"/>
+                                                    <outlet property="dialUIView_delegate" destination="Y6W-OH-hqX" id="YLi-eg-8Ov"/>
+                                                    <outlet property="label" destination="Xbx-pE-Hve" id="trd-s8-xHa"/>
+                                                </connections>
+                                            </view>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Xbx-pE-Hve">
+                                                <rect key="frame" x="79" y="163" width="10.333333333333329" height="21"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="21" id="YEE-Su-3ZB"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="168" id="B7W-Mh-Yxz"/>
+                                            <constraint firstItem="Xbx-pE-Hve" firstAttribute="top" secondItem="kXo-1i-Wtc" secondAttribute="bottom" constant="15" id="FxE-eo-nDV"/>
+                                            <constraint firstAttribute="height" constant="204" id="JTb-7X-r6S"/>
+                                            <constraint firstItem="Xbx-pE-Hve" firstAttribute="centerX" secondItem="jjr-eX-Slo" secondAttribute="centerX" id="Wzy-FK-lHD"/>
+                                            <constraint firstItem="kXo-1i-Wtc" firstAttribute="top" secondItem="jjr-eX-Slo" secondAttribute="top" constant="20" symbolic="YES" id="tnj-Vx-Aw4"/>
+                                            <constraint firstItem="kXo-1i-Wtc" firstAttribute="centerX" secondItem="jjr-eX-Slo" secondAttribute="centerX" id="vQy-Rc-WCx"/>
+                                        </constraints>
+                                    </view>
                                 </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <constraints>
-                                    <constraint firstAttribute="width" constant="200" id="OHg-E1-vqp"/>
-                                    <constraint firstAttribute="height" constant="200" id="Y6V-pc-Chs"/>
+                                    <constraint firstAttribute="trailing" secondItem="jjr-eX-Slo" secondAttribute="trailing" constant="9" id="6e9-NY-BPH"/>
+                                    <constraint firstAttribute="height" constant="240" id="BQE-4V-ORX"/>
+                                    <constraint firstItem="jjr-eX-Slo" firstAttribute="top" secondItem="ANj-Xo-SpI" secondAttribute="top" constant="18" id="Nvj-UO-QyN"/>
+                                    <constraint firstItem="23H-PH-bzG" firstAttribute="leading" secondItem="ANj-Xo-SpI" secondAttribute="leading" constant="8" id="QcV-cl-EWi"/>
+                                    <constraint firstAttribute="bottom" secondItem="23H-PH-bzG" secondAttribute="bottom" constant="20" symbolic="YES" id="Ui2-5f-WdZ"/>
+                                    <constraint firstItem="23H-PH-bzG" firstAttribute="top" secondItem="ANj-Xo-SpI" secondAttribute="top" constant="16" id="yxg-Ri-8wp"/>
                                 </constraints>
-                                <connections>
-                                    <outlet property="background" destination="cZv-Is-OUW" id="asa-2T-zbO"/>
-                                    <outlet property="dialUIView_delegate" destination="BYZ-38-t0r" id="OzR-LE-2oz"/>
-                                </connections>
                             </view>
-                            <view tag="1" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="e2x-ff-Ulp" userLabel="DialUI View 2" customClass="DialUIView">
-                                <subviews>
-                                    <imageView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" fixedFrame="YES" image="pie02.png" translatesAutoresizingMaskIntoConstraints="NO" id="5He-Mu-mpZ">
-                                        <frame key="frameInset" width="200" height="200"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                    </imageView>
-                                </subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Spin the dials" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Gck-sP-VWE">
+                                <rect key="frame" x="135.66666666666666" y="79" width="130.99999999999997" height="21"/>
                                 <constraints>
-                                    <constraint firstAttribute="width" constant="200" id="63T-1k-6K7"/>
-                                    <constraint firstAttribute="height" constant="200" id="bqt-4y-124"/>
-                                </constraints>
-                                <connections>
-                                    <outlet property="background" destination="5He-Mu-mpZ" id="duP-NL-Mvt"/>
-                                    <outlet property="dialUIView_delegate" destination="BYZ-38-t0r" id="PfK-zg-HIA"/>
-                                </connections>
-                            </view>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="FoP-SE-8sP" userLabel="Label1">
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="200" id="2fO-vg-iyG"/>
-                                    <constraint firstAttribute="height" constant="21" id="Mxv-Ny-wma"/>
+                                    <constraint firstAttribute="height" constant="21" id="cmb-zC-hhM"/>
+                                    <constraint firstAttribute="width" constant="131" id="neW-jv-j8k"/>
                                 </constraints>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="NRC-PY-YZz" userLabel="Label2">
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="200" id="3mW-3F-TNn"/>
-                                    <constraint firstAttribute="height" constant="21" id="rit-gx-jq2"/>
-                                </constraints>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                         </subviews>
-                        <color key="backgroundColor" red="0.40000000596046448" green="0.40000000596046448" blue="0.40000000596046448" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="wVN-xH-YP2" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="100" id="0J0-uY-24o"/>
-                            <constraint firstAttribute="trailing" secondItem="e2x-ff-Ulp" secondAttribute="trailing" constant="40" id="MiQ-Ff-40e"/>
-                            <constraint firstItem="wVN-xH-YP2" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="40" id="W3z-gm-t8c"/>
-                            <constraint firstItem="FoP-SE-8sP" firstAttribute="leading" secondItem="wVN-xH-YP2" secondAttribute="trailing" constant="-200" id="X1X-Ff-rtA"/>
-                            <constraint firstItem="e2x-ff-Ulp" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="100" id="lGW-HY-cSG"/>
-                            <constraint firstItem="NRC-PY-YZz" firstAttribute="top" secondItem="e2x-ff-Ulp" secondAttribute="bottom" constant="40" id="qIU-z5-Zvr"/>
-                            <constraint firstItem="FoP-SE-8sP" firstAttribute="top" secondItem="wVN-xH-YP2" secondAttribute="bottom" constant="40" id="tLd-Sh-5qX"/>
-                            <constraint firstItem="NRC-PY-YZz" firstAttribute="leading" secondItem="e2x-ff-Ulp" secondAttribute="trailing" constant="-200" id="u1Q-Ck-yeb"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="ANj-Xo-SpI" secondAttribute="trailing" constant="16" id="0eT-fd-1C0"/>
+                            <constraint firstItem="ANj-Xo-SpI" firstAttribute="top" secondItem="Gck-sP-VWE" secondAttribute="bottom" constant="7" id="0kK-Bh-Jh1"/>
+                            <constraint firstItem="ANj-Xo-SpI" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="16" id="2UG-LR-spM"/>
+                            <constraint firstItem="ANj-Xo-SpI" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="45" id="ly0-Mh-FI3"/>
+                            <constraint firstItem="Gck-sP-VWE" firstAttribute="centerX" secondItem="5EZ-qb-Rvc" secondAttribute="centerX" id="muX-0c-Hof"/>
                         </constraints>
                     </view>
-                    <simulatedStatusBarMetrics key="simulatedStatusBarMetrics"/>
-                    <nil key="simulatedTopBarMetrics"/>
-                    <nil key="simulatedBottomBarMetrics"/>
-                    <connections>
-                        <outlet property="label1" destination="FoP-SE-8sP" id="071-mk-IHF"/>
-                        <outlet property="label2" destination="NRC-PY-YZz" id="w1V-QU-x6c"/>
-                    </connections>
                 </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="137.31343283582089" y="91.990846681922193"/>
         </scene>
     </scenes>
     <resources>
-        <image name="pie01.png" width="300" height="300"/>
-        <image name="pie02.png" width="300" height="300"/>
+        <image name="pie01" width="300" height="300"/>
+        <image name="pie02" width="300" height="300"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
     </resources>
 </document>
